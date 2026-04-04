@@ -3,9 +3,9 @@ import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 
 const MOCK_POSTS = [
-  { id: 1, author: { name: 'Maria K.', location: 'Lisbon', initials: 'MK' }, content: 'Just landed in Kyoto! The bullet train from Tokyo was surreal. If you\'re planning this route, book the JR Pass 3 weeks early. Happy to share my full itinerary with anyone interested.', time: '2h ago', likes: 42, comments: 8 },
-  { id: 2, author: { name: 'James R.', location: 'Cape Town', initials: 'JR' }, content: 'Looking for 2 more people to join our Morocco desert trip in November. We have a riad booked in Marrakech and a guided Sahara camp night planned. Budget: ~$1,200 all-in.', time: '5h ago', likes: 27, comments: 14 },
-  { id: 3, author: { name: 'Sofia M.', location: 'Barcelona', initials: 'SM' }, content: 'Just finished the Camino de Santiago. 800km in 33 days. Hardest thing I\'ve ever done and the best decision of my life. If you\'re thinking about it — just go.', time: '1d ago', likes: 134, comments: 31 },
+  { id: 1, author: { name: 'Saketh N.', location: 'Hyderabad', initials: 'SN' }, content: 'Just landed in Maldives! The flight from Hyderabad was absolutely breathtaking. If you\'re planning this route, book your seaplane transfers at least 3 weeks early. Happy to share my full itinerary with anyone interested.', time: '2h ago', likes: 42, comments: 8 },
+  { id: 2, author: { name: 'Prem P.', location: 'Cincinnati', initials: 'PP' }, content: 'Driving from Cincinnati to Colorado for the fall colors and it\'s unreal. The Rocky Mountain views are something else. Looking for 2 more people to join — we have cabin accommodation booked and plenty of hiking trails planned. Budget: ~$800 all-in.', time: '5h ago', likes: 27, comments: 14 },
+  { id: 3, author: { name: 'Sam J.', location: 'Miami', initials: 'SJ' }, content: 'Just got back from Cancún and I\'m already planning my next trip back. Flew from Miami and it was the easiest getaway ever. The beaches, the food, the cenotes — absolutely worth it. If you\'re thinking about it, just go.', time: '1d ago', likes: 134, comments: 31 },
 ];
 
 export default function Community() {

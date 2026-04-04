@@ -60,9 +60,9 @@ export default function Home() {
           <div className="grid-3">
             {trips.length > 0 ? trips.map(trip => <TripCard key={trip._id} trip={trip} />) : (
               [
-                { _id: '1', title: 'Japan in Autumn', destinations: [{ city: 'Tokyo' }, { city: 'Kyoto' }], startDate: '2025-10-12', endDate: '2025-10-26', maxParticipants: 8, participants: [1, 2, 3, 4], status: 'open', organizer: { name: 'Maria K.' } },
-                { _id: '2', title: 'Athens to Santorini', destinations: [{ city: 'Athens' }, { city: 'Santorini' }], startDate: '2025-09-03', endDate: '2025-09-12', maxParticipants: 6, participants: [1, 2, 3, 4], status: 'open', organizer: { name: 'James R.' } },
-                { _id: '3', title: 'Costa Rica Eco Tour', destinations: [{ city: 'San José' }, { city: 'Manuel Antonio' }], startDate: '2025-11-01', endDate: '2025-11-11', maxParticipants: 10, participants: [1, 2, 3, 4], status: 'open', organizer: { name: 'Sofia M.' } },
+                { _id: '1', title: 'Maldives in Summer', destinations: [{ city: 'Hyderabad' }, { city: 'Maldives' }], startDate: '2025-06-15', endDate: '2025-06-25', maxParticipants: 8, participants: [1, 2, 3, 4], status: 'open', organizer: { name: 'Saketh N.' } },
+                { _id: '2', title: 'Colorado in Fall', destinations: [{ city: 'Cincinnati' }, { city: 'Colorado' }], startDate: '2025-09-03', endDate: '2025-09-12', maxParticipants: 6, participants: [1, 2, 3, 4], status: 'open', organizer: { name: 'Prem P.' } },
+                { _id: '3', title: 'Mexico Adventure', destinations: [{ city: 'Miami' }, { city: 'Cancún' }], startDate: '2025-10-31', endDate: '2025-11-10', maxParticipants: 10, participants: [1, 2, 3, 4], status: 'open', organizer: { name: 'Sam J.' } },
               ].map(trip => <TripCard key={trip._id} trip={trip} />)
             )}
           </div>

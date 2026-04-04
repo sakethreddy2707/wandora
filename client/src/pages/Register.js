@@ -33,7 +33,7 @@ export default function Register() {
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           <div>
             <label style={{ fontSize: 13, color: '#6b6b6b', display: 'block', marginBottom: 4 }}>Full name</label>
-            <input type="text" placeholder="Maria Kowalski" value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} required />
+            <input type="text" placeholder="Virat Kohli" value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} required />
           </div>
           <div>
             <label style={{ fontSize: 13, color: '#6b6b6b', display: 'block', marginBottom: 4 }}>Email</label>
